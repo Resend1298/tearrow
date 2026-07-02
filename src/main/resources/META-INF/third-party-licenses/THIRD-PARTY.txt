@@ -1,5 +1,7 @@
 
-Lists of 20 third-party dependencies.
+Lists of 22 third-party dependencies.
+     (EPL-2.0) (LGPL-2.1-only) Logback Classic Module (ch.qos.logback:logback-classic:1.5.37 - http://logback.qos.ch/logback-classic)
+     (EPL-2.0) (LGPL-2.1-only) Logback Core Module (ch.qos.logback:logback-core:1.5.37 - http://logback.qos.ch/logback-core)
      (The Apache Software License, Version 2.0) Jackson-annotations (com.fasterxml.jackson.core:jackson-annotations:2.17.2 - https://github.com/FasterXML/jackson)
      (The Apache Software License, Version 2.0) Jackson-core (com.fasterxml.jackson.core:jackson-core:2.17.2 - https://github.com/FasterXML/jackson-core)
      (The Apache Software License, Version 2.0) jackson-databind (com.fasterxml.jackson.core:jackson-databind:2.17.2 - https://github.com/FasterXML/jackson)
@@ -16,7 +18,7 @@ Lists of 20 third-party dependencies.
      (The Apache License, Version 2.0) Kotlin Stdlib Jdk7 (org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.21 - https://kotlinlang.org/)
      (The Apache License, Version 2.0) Kotlin Stdlib Jdk8 (org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.21 - https://kotlinlang.org/)
      (Public Domain) JSON in Java (org.json:json:20260522 - https://github.com/douglascrockford/JSON-java)
-     (MIT License) SLF4J API Module (org.slf4j:slf4j-api:2.0.12 - http://www.slf4j.org)
+     (MIT License) SLF4J API Module (org.slf4j:slf4j-api:2.0.18 - http://www.slf4j.org)
      (MIT License) Telegram Bots Client (org.telegram:telegrambots-client:10.0.0 - https://github.com/rubenlagus/TelegramBots)
      (MIT License) Telegram Bots Long Polling (org.telegram:telegrambots-longpolling:10.0.0 - https://github.com/rubenlagus/TelegramBots)
      (MIT License) Telegram Bots Meta (org.telegram:telegrambots-meta:10.0.0 - https://github.com/rubenlagus/TelegramBots)

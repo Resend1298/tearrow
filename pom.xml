@@ -36,6 +36,16 @@
 			<artifactId>telegrambots-client</artifactId>
 			<version>10.0.0</version>
 		</dependency>
+		<dependency>
+			<groupId>org.slf4j</groupId>
+			<artifactId>slf4j-api</artifactId>
+			<version>2.0.18</version>
+		</dependency>
+		<dependency>
+			<groupId>ch.qos.logback</groupId>
+			<artifactId>logback-classic</artifactId>
+			<version>1.5.37</version>
+		</dependency>
 	</dependencies>
 
 	<build>
@@ -96,7 +106,7 @@
 						${project.basedir}/src/main/resources/META-INF/third-party-licenses/licenses.xml
 					</licensesOutputFile>
 					<licenseMerges>
-						<licenseMerge>MIT License|The MIT License</licenseMerge>
+						<licenseMerge>MIT License|The MIT License|MIT</licenseMerge>
 					</licenseMerges>
 					<useDefaultUrlReplacements>true</useDefaultUrlReplacements>
 					<licenseUrlReplacements>
@@ -104,9 +114,28 @@
 							<!--
 								http://opensource.org/licenses/MIT
 								http://www.opensource.org/licenses/mit-license.php
+								https://opensource.org/license/mit
 							-->
-							<regexp>http://(www\.)?opensource\.org/licenses/(MIT|mit-license\.php)$</regexp>
+							<regexp>https?://(www\.)?opensource\.org/licenses?/(MIT|mit-license\.php|mit)$</regexp>
 							<replacement>https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt
+							</replacement>
+						</licenseUrlReplacement>
+						<licenseUrlReplacement>
+							<!--
+								https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+							-->
+							<regexp>https://www\.gnu\.org/licenses/old-licenses/lgpl-2\.1\.html</regexp>
+							<replacement>
+								https://raw.githubusercontent.com/spdx/license-list-data/refs/heads/main/text/LGPL-2.1-or-later.txt
+							</replacement>
+						</licenseUrlReplacement>
+						<licenseUrlReplacement>
+							<!--
+								https://www.eclipse.org/legal/epl-v20.html
+							-->
+							<regexp>https://www\.eclipse\.org/legal/epl-v20\.html</regexp>
+							<replacement>
+								https://raw.githubusercontent.com/spdx/license-list-data/refs/heads/main/text/EPL-2.0.txt
 							</replacement>
 						</licenseUrlReplacement>
 					</licenseUrlReplacements>

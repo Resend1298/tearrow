@@ -1,6 +1,8 @@
 package me.pann.tearrow.telegram;
 
 import me.pann.tearrow.service.TeArrowService;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.telegram.telegrambots.longpolling.util.LongPollingSingleThreadUpdateConsumer;
 import org.telegram.telegrambots.meta.api.methods.commands.SetMyCommands;
 import org.telegram.telegrambots.meta.api.methods.send.SendMessage;
@@ -29,6 +31,7 @@ public class TeArrowBot implements LongPollingSingleThreadUpdateConsumer {
 			new BotCommand("start", "Show introduction, usage, and license information"),
 			new BotCommand("help", "Same as /start")
 	);
+	private static final Logger logger = LoggerFactory.getLogger(TeArrowBot.class);
 
 	public TeArrowBot(TeArrowService teArrowService, TelegramClient telegramClient) {
 		this.teArrowService = teArrowService;
@@ -45,7 +48,7 @@ public class TeArrowBot implements LongPollingSingleThreadUpdateConsumer {
 				try {
 					telegramClient.execute(sendMessage);
 				} catch (TelegramApiException e) {
-					e.printStackTrace();
+					logger.error("Failed to send start message", e);
 				}
 				return;
 			}
@@ -60,13 +63,18 @@ public class TeArrowBot implements LongPollingSingleThreadUpdateConsumer {
 				try {
 					telegramClient.execute(sendMessage);
 				} catch (TelegramApiException e) {
-					e.printStackTrace();
+					logger.error("Failed to send reply message", e);
 				}
 			}
 		}
 	}
 
-	public void registerCommands() throws TelegramApiException {
-		telegramClient.execute(new SetMyCommands(COMMANDS));
+	public void registerCommands() {
+		try {
+			telegramClient.execute(new SetMyCommands(COMMANDS));
+		} catch (TelegramApiException e) {
+			logger.error("Failed to register commands", e);
+			System.exit(1);
+		}
 	}
 }

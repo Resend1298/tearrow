@@ -9,13 +9,13 @@
         <license>
           <name>EPL-2.0</name>
           <url>https://www.eclipse.org/legal/epl-v20.html</url>
-          <file>epl-2.0 - epl-2.0.txt</file>
+          <file>EPL-2.0.txt</file>
           <comments>Eclipse Public License 2.0</comments>
         </license>
         <license>
           <name>LGPL-2.1-only</name>
           <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html</url>
-          <file>lgpl-2.1-only - lgpl-2.1-or-later.txt</file>
+          <file>LGPL-2.1.txt</file>
           <comments>GNU Lesser General Public License v2.1 only</comments>
         </license>
       </licenses>
@@ -28,13 +28,13 @@
         <license>
           <name>EPL-2.0</name>
           <url>https://www.eclipse.org/legal/epl-v20.html</url>
-          <file>epl-2.0 - epl-2.0.txt</file>
+          <file>EPL-2.0.txt</file>
           <comments>Eclipse Public License 2.0</comments>
         </license>
         <license>
           <name>LGPL-2.1-only</name>
           <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html</url>
-          <file>lgpl-2.1-only - lgpl-2.1-or-later.txt</file>
+          <file>LGPL-2.1.txt</file>
           <comments>GNU Lesser General Public License v2.1 only</comments>
         </license>
       </licenses>
@@ -48,7 +48,7 @@
           <name>The Apache Software License, Version 2.0</name>
           <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
           <distribution>repo</distribution>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -61,7 +61,7 @@
           <name>The Apache Software License, Version 2.0</name>
           <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
           <distribution>repo</distribution>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -74,7 +74,7 @@
           <name>The Apache Software License, Version 2.0</name>
           <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
           <distribution>repo</distribution>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -87,7 +87,7 @@
           <name>The Apache Software License, Version 2.0</name>
           <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
           <distribution>repo</distribution>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -99,7 +99,7 @@
         <license>
           <name>The Apache Software License, Version 2.0</name>
           <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -112,7 +112,7 @@
           <name>The Apache Software License, Version 2.0</name>
           <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
           <distribution>repo</distribution>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -125,7 +125,7 @@
           <name>The Apache Software License, Version 2.0</name>
           <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
           <distribution>repo</distribution>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -138,7 +138,7 @@
           <name>Apache-2.0</name>
           <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
           <distribution>repo</distribution>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -151,7 +151,7 @@
           <name>Apache-2.0</name>
           <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
           <distribution>repo</distribution>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -164,7 +164,7 @@
           <name>MIT License</name>
           <url>http://opensource.org/licenses/MIT</url>
           <distribution>repo</distribution>
-          <file>mit license - mit.txt</file>
+          <file>MIT.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -177,7 +177,7 @@
           <name>The Apache Software License, Version 2.0</name>
           <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
           <distribution>repo</distribution>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
           <comments>A business-friendly OSS license</comments>
         </license>
       </licenses>
@@ -190,7 +190,7 @@
         <license>
           <name>The Apache License, Version 2.0</name>
           <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -202,7 +202,7 @@
         <license>
           <name>The Apache License, Version 2.0</name>
           <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -214,7 +214,7 @@
         <license>
           <name>The Apache License, Version 2.0</name>
           <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -226,7 +226,7 @@
         <license>
           <name>The Apache License, Version 2.0</name>
           <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
-          <file>the apache software license, version 2.0 - license-2.0.txt</file>
+          <file>Apache-2.0.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -239,7 +239,7 @@
           <name>Public Domain</name>
           <url>https://github.com/stleary/JSON-java/blob/master/LICENSE</url>
           <distribution>repo</distribution>
-          <file>public domain - license.txt</file>
+          <file>org-json-public-domain.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -252,7 +252,7 @@
           <name>MIT License</name>
           <url>https://opensource.org/license/mit</url>
           <distribution>repo</distribution>
-          <file>mit license - mit.txt</file>
+          <file>MIT.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -265,7 +265,7 @@
           <name>MIT License</name>
           <url>http://www.opensource.org/licenses/mit-license.php</url>
           <distribution>repo</distribution>
-          <file>mit license - mit.txt</file>
+          <file>MIT.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -278,7 +278,7 @@
           <name>MIT License</name>
           <url>http://www.opensource.org/licenses/mit-license.php</url>
           <distribution>repo</distribution>
-          <file>mit license - mit.txt</file>
+          <file>MIT.txt</file>
         </license>
       </licenses>
     </dependency>
@@ -291,7 +291,7 @@
           <name>MIT License</name>
           <url>http://www.opensource.org/licenses/mit-license.php</url>
           <distribution>repo</distribution>
-          <file>mit license - mit.txt</file>
+          <file>MIT.txt</file>
         </license>
       </licenses>
     </dependency>

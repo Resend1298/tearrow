@@ -7,6 +7,8 @@
 
 A Telegram bot that replies with DeArrow title replacement when YouTube links are sent in a chat.
 
+![TeArrow replying with a DeArrow title for a YouTube link in Telegram](screenshot.png)
+
 ## Usage
 
 Due to the nature of this bot, it needs to be able to read all messages in group chats.
